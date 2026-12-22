@@ -28,14 +28,6 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-body{
-  background-image: url('/Slide.svg');
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  background-position: center;
-}
-
 * {
   box-sizing: border-box;
   padding: 0;

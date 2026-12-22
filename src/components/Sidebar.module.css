@@ -118,6 +118,14 @@
   transform: scale(1.1);
 }
 
+/* On wide screens the open sidebar pushes the page instead of covering it */
+@media (min-width: 769px) {
+  .open ~ main {
+    margin-left: 280px;
+    min-width: 0;
+  }
+}
+
 /* Responsive for mobile */
 @media (max-width: 768px) {
   .sidebar {
