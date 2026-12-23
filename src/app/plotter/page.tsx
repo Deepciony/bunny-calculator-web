@@ -295,7 +295,7 @@ export default function PlotterPage() {
         {isLoading ? (<p className={styles.message}>Loading...</p>) :
          error ? (<p className={`${styles.message} ${styles.error}`}>{error}</p>) :
          (
-          <Plot data={plotData} layout={plotLayout} config={{ responsive: true }} className="w-full h-full" />
+          <Plot data={plotData} layout={{ ...plotLayout, title: { text: plotLayout.title } }} config={{ responsive: true }} className="w-full h-full" />
         )}
       </div>
     </div>
